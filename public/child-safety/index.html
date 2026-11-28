@@ -141,12 +141,18 @@
         </ul>
 
         <!--
-          When in-app reporting ships (vespers#1145), add to the paragraph
-          below: "Reports can also be made from within the app on any message
-          or photo." Do NOT add it before then — the reporting backend exists
-          but has no user-facing UI, and Google cross-checks these standards
-          against actual app behaviour.
+          Keep this paragraph true of the app: Google cross-checks these
+          standards against how the app behaves (vespers
+          docs/operations/store-compliance-answers.md §4.3).
         -->
+        <p>
+          In the app, any message, prayer intention, event post or photo can be
+          reported from the item itself, and any user can be blocked. Reports go
+          to the parish's safeguarding reviewers. You can also write to us from
+          the app's Help page, in the account menu, including about a concern
+          that is not attached to any message or photo.
+        </p>
+
         <p>
           Concerns may also be raised with the parish or diocesan safeguarding
           coordinator, who can escalate to us.
@@ -170,17 +176,25 @@
 
         <h2>How we respond</h2>
 
+        <!--
+          Interim wording (vespers ADR-024 D12, operator decision 2026-11-28):
+          true of what Vespers can do today. The present-tense "we remove it
+          ... and report it" waits until in-app escalation to Lucernarium
+          (vespers#1765) and the operator's remove-from-view action are in
+          production and counsel has signed off the wording (ADR-024 L9).
+        -->
         <ul>
           <li>
-            On becoming aware of apparent child sexual abuse material on the
-            platform, we remove it, preserve the associated records as required,
-            and report it to the National Center for Missing &amp; Exploited
-            Children (NCMEC) in accordance with our obligations under United
-            States law.
+            When apparent child sexual abuse material on Vespers comes to our
+            attention, the associated records are preserved, and it is removed
+            from view where it can be. United States law requires electronic
+            service providers to report apparent child sexual exploitation to the
+            National Center for Missing &amp; Exploited Children (NCMEC)
+            CyberTipline, and Lucernarium LLC is registered to do so.
           </li>
           <li>
-            We suspend or terminate the access of any person who violates these
-            standards, and notify the relevant parish or diocesan authority.
+            Parish administrators can suspend or remove any member who violates
+            these standards.
           </li>
           <li>
             We cooperate with law enforcement and with lawful requests relating
