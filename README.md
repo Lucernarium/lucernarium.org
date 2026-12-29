@@ -43,6 +43,13 @@ Two ways to deploy:
   command; `wrangler.jsonc` supplies the rest.
 - **CLI** — `npx wrangler deploy` (after `npx wrangler login`).
 
+**Only `main` may publish.** The site is connected to this repository, so a merge
+to `main` goes live. Keep **Builds for non-production branches** turned off in the
+Worker's build settings. The deploy command publishes whatever was built, so with
+that setting on, pushing any branch replaces the live site. That happened on
+December 28, 2026: a draft child-safety page was public for about four hours. A
+draft pull request does not prevent it.
+
 DNS already lives on Cloudflare, so the custom domain and TLS are attached from
 the Worker's **Domains** tab.
 
