@@ -57,9 +57,9 @@ the Worker's **Domains** tab.
 
 `child-safety/index.html` is a **public commitment**, not marketing copy. Two rules for editing it:
 
-**Never claim a capability the product does not have.** Google cross-checks published child safety standards against actual app behaviour. The page currently makes no proactive content-scanning claim, because Vespers has none (vespers/#1147), and no in-app reporting claim, because the reporting backend exists but has no user-facing UI (vespers/#1145). An HTML comment in the file marks the exact sentence to add when #1145 ships — and not before.
+**Never claim a capability the product does not have, and state the limits it does have.** Google cross-checks published child safety standards against actual app behavior. Check every sentence against the Vespers code, its ADR-024 and `docs/operations/internal-procedures.md` before changing it. The page makes no automatic-detection claim and promises no response time. It says plainly that Lucernarium cannot remove a private message or suspend an account, that in-app reports go to the parish, and that a report does not notify the diocese. HTML comments in the file name the product changes that would make a sentence untrue.
 
-**The NCMEC paragraph describes a legal obligation** under 18 U.S.C. § 2258A that applies regardless of what this page says. It has not been reviewed by counsel. If review becomes available, this is worth a read — though the higher-value use of legal time is the state age-assurance question (vespers/#1157), which concerns jurisdictional exposure rather than wording.
+**Counsel reads the wording before it is published** (vespers ADR-024, question L9). The page states what we do; it makes no statement of what the law requires.
 
 Bump the "Last updated" date on any substantive change.
 

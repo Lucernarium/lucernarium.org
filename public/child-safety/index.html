@@ -41,71 +41,89 @@
 
         <p>
           Child sexual abuse and exploitation is absolutely prohibited on
-          Vespers. This includes, without limitation:
+          Vespers. This includes, but is not limited to:
         </p>
 
         <ul>
           <li>
-            Child sexual abuse material (CSAM), in any form, whether real,
-            generated, or altered.
+            Child sexual abuse material (CSAM) in any form, whether real,
+            computer-generated, or altered.
           </li>
           <li>
-            Sexualisation of a minor, including sexualised commentary about a
-            minor or the sexualised depiction of a minor.
+            Sexualizing a minor, including sexual comments about a minor or
+            showing a minor in a sexual way.
           </li>
           <li>
-            Grooming, sextortion, solicitation of a minor, or any attempt to
+            Grooming a minor, sextortion (threatening to share sexual images),
+            asking a minor for sexual contact or images, or any attempt to
             arrange sexual contact with a minor.
           </li>
           <li>
-            Trafficking of a minor, or the advertisement, promotion, or
-            facilitation of any of the above.
+            Trafficking a minor, or advertising, promoting, or helping with any
+            of the above.
           </li>
         </ul>
 
         <p>
-          These prohibitions apply to every person using Vespers, without
-          exception, and are additional to the terms of service and to the
-          safeguarding policies of the parish or diocese a user belongs to.
+          These rules apply to every person using Vespers, without exception.
+          They are in addition to the terms of service and to the safeguarding
+          policies of the person's parish or diocese.
         </p>
 
         <h2>How Vespers is designed to reduce risk</h2>
 
+        <!--
+          Every sentence in this list describes the app's behavior. Check it
+          against the vespers code before changing it, and change it when the
+          app changes (services/safe_messaging.py, services/lock_state.py).
+        -->
         <p>
-          Vespers is not an open social network. Its structure is intended to
-          remove the conditions in which grooming and exploitation typically
-          occur online:
+          Vespers is not an open social network. It is built for people who
+          already belong to a parish:
         </p>
 
         <ul>
           <li>
-            <strong>No strangers.</strong> Access is by invitation only. A
-            person needs an invitation from a parish to join. There is no
-            public sign-up, no discovery of users outside a parish, and no
-            matching with unknown people.
+            <strong>Invitation only.</strong> A person needs an invitation from
+            a parish to join. There is no public sign-up, no way to look up
+            people outside your own parish, and no matching with strangers.
           </li>
           <li>
-            <strong>No unsupervised adult&ndash;minor conversation.</strong> Any
-            direct conversation involving a minor requires two vetted adults to
-            be present. The one exception is one vetted adult together with a
-            parent or guardian of each minor in the conversation, and one person
-            cannot count as both. This is enforced when a conversation is
-            created, when participants are added or leave, and at the moment each
-            message is sent. It cannot be overridden by an administrator.
+            <strong>No one-to-one private messages with a minor.</strong> A
+            private conversation that includes anyone under 18 must also include
+            two vetted adults. The one exception is one vetted adult together
+            with a parent or guardian of each minor in the conversation, and one
+            person cannot count as both. Vespers checks this when a conversation
+            is started, when people are added or leave, and each time a message
+            is sent or edited. If the rule is not met, no one can send messages
+            there. No administrator can turn it off.
+          </li>
+          <li>
+            <strong>What &ldquo;vetted&rdquo; means.</strong> A vetted adult is
+            one whose parish has recorded a current background check and
+            completed safe-environment training. The parish is responsible for
+            those checks. Lucernarium does not carry them out.
           </li>
           <li>
             <strong>Accounts carry names.</strong> Members see the name on each
-            other's accounts. The one exception is a prayer intention, which a
-            member can post, and reply to, without showing their name to other
-            members.
+            other's accounts, and there is no anonymous messaging. The one
+            exception is a prayer intention, which a member can post, and reply
+            to, without showing their name to other members. Vespers still
+            records who posted it, and if it is reported, the parish's
+            administrators can see who that is.
           </li>
           <li>
-            <strong>A minimum age of 13.</strong> Vespers is not offered to
-            children under 13.
+            <strong>A minimum age of 13.</strong> Vespers asks for a date of
+            birth when an account is created, and does not create the account if
+            that date shows the person is under 13.
           </li>
           <li>
-            <strong>Guardians have a defined role</strong> in their children's
-            participation.
+            <strong>A parent or guardian must agree.</strong> The account of a
+            member aged 13 to 17 stays locked until the parish has linked a
+            parent or guardian to it and that person's acceptance of the terms
+            is recorded, either by them in the app or by a parish administrator
+            who has confirmed it with them. Being linked as a guardian does not
+            let a parent read the minor's messages.
           </li>
         </ul>
 
@@ -119,10 +137,10 @@
             </strong>
           </p>
           <p>
-            In the United States, suspected child sexual exploitation can also be
-            reported to the National Center for Missing &amp; Exploited Children
-            (NCMEC) CyberTipline at
-            <a href="https://report.cybertip.org">report.cybertip.org</a> or
+            In the United States, suspected child sexual exploitation can also
+            be reported to the National Center for Missing &amp; Exploited
+            Children (NCMEC) CyberTipline at <a
+            href="https://report.cybertip.org">report.cybertip.org</a> or
             1-800-843-5678.
           </p>
         </div>
@@ -144,26 +162,54 @@
           </li>
         </ul>
 
+        <p>
+          When we receive a child-safety concern, we reply to say so. We may not
+          be able to tell you more than that. If what you tell us means someone
+          could be at risk, we may need to share it with others who can help
+          keep people safe, such as your parish or diocese, or the police. We
+          put child-safety concerns ahead of every other kind of message we
+          receive. Writing to us does not replace a report to the police or to
+          child-protection authorities.
+        </p>
+
         <!--
-          Keep this paragraph true of the app: Google cross-checks these
+          Keep these paragraphs true of the app: Google cross-checks these
           standards against how the app behaves (vespers
-          docs/operations/store-compliance-answers.md §4.3).
+          docs/operations/store-compliance-answers.md, section 4). "Cannot read
+          private messages" stops being true if reported-message disclosure
+          (vespers ADR-022) is ever switched on; change it in the same step.
         -->
         <p>
-          In the app, any message, prayer intention, event post or photo can be
-          reported from the item itself, and you can block another member of your
-          parish. Reports go to your parish's administrators. You can also write
-          to us from the app's Help page, in the account menu, including about a
-          concern that is not attached to any message or photo.
+          <strong>In the app,</strong> you can report another person's message,
+          photo, event, prayer intention, or prayer reply from the item itself,
+          and choose &ldquo;This is about a child's safety&rdquo; as the reason.
+          You can also block another member of your parish. The app's Help page,
+          in the account menu, gives the address above for a concern that is not
+          about any one item.
         </p>
 
         <p>
-          Concerns may also be raised with your parish or diocese.
+          <strong>Who sees a report.</strong> A report made in the app goes to
+          your parish's administrators, not directly to Lucernarium. An
+          administrator who is the person reported does not see that report.
+          Administrators cannot read private messages they are not part of, so
+          if you report one, say what happened in your own words. If you would
+          rather not go through your parish, write to us.
         </p>
 
         <p>
-          When we receive a child-safety concern, we reply to say so. We put
-          child-safety concerns ahead of every other kind of message we receive.
+          <strong>How a report reaches us.</strong> If a parish administrator
+          suspects child sexual abuse material, or that a child is being groomed
+          or exploited, they can escalate the report to Lucernarium from inside
+          the app. That alerts us, and keeps the item and the reported person's
+          account from being permanently deleted.
+        </p>
+
+        <p>
+          <strong>Your diocese.</strong> A report to your parish or to us does
+          not notify your diocese, and we do not pass reports on to the diocese
+          as a routine step. If you want your diocese to know about a concern,
+          contact it directly.
         </p>
 
         <!--
@@ -180,42 +226,56 @@
         <h2>How we respond</h2>
 
         <!--
-          Interim wording (vespers ADR-024 D12, operator decision 2026-11-28):
-          true of what Vespers can do today. The present-tense "we remove it
-          ... and report it" waits until in-app escalation to Lucernarium
-          (vespers#1765) and the operator's remove-from-view action are in
-          production and counsel has signed off the wording (ADR-024 L9).
+          Present tense since the operator's decision of 2026-12-10
+          (vespers#1154): in-app escalation has been in production since
+          v0.98.0 and removal of an escalated event since v0.99.0 (vespers
+          ADR-024 D12). Each limit below is a fact about the product. Change it
+          here when the product changes: platform-wide suspension is
+          vespers#1763.
         -->
         <ul>
           <li>
-            When apparent child sexual abuse material on Vespers comes to our
-            attention, the associated records are preserved, and it is removed
-            from view where it can be. United States law requires electronic
-            service providers to report apparent child sexual exploitation to the
-            National Center for Missing &amp; Exploited Children (NCMEC)
-            CyberTipline, and Lucernarium LLC is registered to do so.
+            <strong>We remove, preserve, and report.</strong> When we learn of
+            apparent child sexual abuse material on Vespers, we remove it from
+            members' view where we can, we preserve what we hold of it and the
+            records connected to it, and we report it to the CyberTipline of the
+            National Center for Missing &amp; Exploited Children (NCMEC).
+            Lucernarium LLC is registered with the CyberTipline as a service
+            provider.
           </li>
           <li>
-            Parish administrators can suspend or remove a member of their own
-            parish who violates these standards.
+            <strong>What we can remove.</strong> Once an item has been escalated
+            to us, we can remove a group message, photo, event, prayer
+            intention, or prayer reply from members' view. Parish administrators
+            can remove these too. Neither we nor a parish administrator can
+            remove a private message from the conversation it is in. We can
+            still preserve it and report it.
           </li>
           <li>
-            We cooperate with law enforcement and with lawful requests relating
-            to child safety investigations.
+            <strong>Who can suspend an account.</strong> Lucernarium cannot
+            suspend an account. Parish administrators can suspend or remove a
+            member of their own parish. That applies to their parish only: if
+            the person belongs to another parish on Vespers, that parish makes
+            its own decision.
           </li>
           <li>
-            We comply with applicable child safety and children's privacy laws in
-            the jurisdictions where Vespers is offered.
+            <strong>Law enforcement.</strong> We cooperate with law enforcement
+            and respond to lawful requests in child-safety investigations.
+          </li>
+          <li>
+            <strong>The law.</strong> We are committed to following the
+            child-safety and children's privacy laws that apply to Vespers.
           </li>
         </ul>
 
         <h2>Review</h2>
 
         <p>
-          These standards are reviewed periodically and updated as the product
-          and the applicable legal landscape change.
+          We review these standards and update them as Vespers and the law
+          change.
         </p>
 
+        <!-- Set this to the day the change is merged: merging publishes it. -->
         <p class="updated">Last updated: December 28, 2026</p>
       </main>
 
